@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Biryani:wght@200;300;400;600;700;800;900&family=Jersey+25&family=Manrope:wght@200..800&family=Noto+Sans+Math&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Play&display=swap" rel="stylesheet">
+<script type="text/javascript" src="js/calculator.js"></script>
+  <title>Calculadora</title>
+
+</head>
+
+
+<body>
+
+
+<div id="calculadora">
+<input type="text" id="solution" readonly>
+<br>
+<div>
+  <input class="num" type="button" value="7" onclick="addSymbol('7')">
+  <input class="num" type="button" value="8" onclick="addSymbol('8')">
+  <input class="num" type="button" value="9" onclick="addSymbol('9')">
+  <input class="extra" type="button" value="/" onclick="addSymbol('/')">
+</div>
+<br>
+<div>
+  <input class="num" type="button" value="4" onclick="addSymbol('4')">
+  <input class="num" type="button" value="5" onclick="addSymbol('5')">
+  <input class="num" type="button" value="6" onclick="addSymbol('6')">
+  <input class="extra" type="button" value="x" onclick="addSymbol('*')">
+</div>
+<br>
+<div>
+  <input class="num" type="button" value="1" onclick="addSymbol('1')">
+  <input class="num" type="button" value="2" onclick="addSymbol('2')">
+  <input class="num" type="button" value="3" onclick="addSymbol('3')">
+  <input class="extra" type="button" value="-" onclick="addSymbol('-')">
+</div>
+<br>
+<div>
+  <input class="extra" type="button" value="=" onclick="calculate()">
+  <input class="num" type="button" value="0" onclick="addSymbol('0')">
+  <input class="extra" type="button" value="C" onclick="clearSolution()">
+  <input class="extra" type="button" value="+" onclick="addSymbol('+')">
+</div>
+</div>
+
+</body>
+</html>
